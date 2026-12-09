@@ -4,6 +4,8 @@ import react from "@vitejs/plugin-react";
 export default defineConfig({
   plugins: [react()],
 
+  base: "/PhysioCare-website/",
+
   server: {
     host: true,
     hmr: true,
